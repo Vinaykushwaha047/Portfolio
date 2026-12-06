@@ -60,6 +60,14 @@
   .contact-panel-left {
     min-height: 360px;
   }
+
+  #skills .skills-container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #tools .skills-container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
@@ -139,12 +147,21 @@
     grid-template-columns: repeat(2, minmax(120px, 1fr));
   }
 
+  #skills .skills-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #tools .skills-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .project-container {
     grid-template-columns: 1fr;
   }
 
   .certificate-container {
     grid-template-columns: 1fr;
+    justify-items: center;
   }
 
   .contact-form-shell {
@@ -207,6 +224,14 @@
   }
 
   .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  #skills .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  #tools .skills-container {
     grid-template-columns: 1fr;
   }
 
@@ -280,6 +305,35 @@
   .contact {
     padding: 65px 5%;
   }
+
+  .certificate-link {
+    width: min(250px, 88vw);
+  }
+
+  .education-timeline::before {
+    left: 21px;
+  }
+
+  .education-timeline .edu-card.timeline-item {
+    grid-template-columns: 44px 1fr;
+    gap: 12px;
+  }
+
+  .timeline-marker {
+    width: 44px;
+    height: 44px;
+    border-width: 4px;
+    font-size: 0.9rem;
+  }
+
+  .edu-card-content {
+    padding: 18px;
+  }
+
+  .edu-card-header {
+    flex-direction: column;
+    gap: 10px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -310,3 +364,44 @@
     bottom: 16px;
   }
 }
+
+@media (max-width: 900px) {
+  #skills .skills-category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .about-highlights span {
+    min-height: 64px;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-timeline::before {
+    left: 21px;
+  }
+
+  .experience-card {
+    grid-template-columns: 44px 1fr;
+    gap: 12px;
+  }
+
+  .experience-marker {
+    width: 44px;
+    height: 44px;
+    border-width: 4px;
+  }
+
+  .experience-header {
+    flex-direction: column;
+  }
+
+  .experience-content {
+    padding: 18px;
+  }
+}
+
+

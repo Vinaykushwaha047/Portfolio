@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="theme-color" content="#f8fafc">
     <meta name="description" content="Portfolio of Vinay Kumar Kushwaha, software engineer and web developer.">
+    <meta name="keywords" content="Vinay Kumar Kushwaha, software engineer, web developer, full stack developer, portfolio">
+    <meta name="author" content="Vinay Kumar Kushwaha">
+    <meta property="og:title" content="Vinay Kumar Kushwaha | Portfolio">
+    <meta property="og:description" content="Software engineering, web development, full-stack applications and machine learning projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Image/profile.jpg">
     <title>Vinay Kumar Kushwaha | Portfolio</title>
     <link rel="icon" type="image/png" href="Image/favicon.png">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
@@ -16,6 +22,7 @@
     <link rel="stylesheet" href="responsive.css"/>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <div class="scroll-progress" aria-hidden="true"></div>
 
     <!-- Navbar -->
@@ -29,6 +36,7 @@
             <a href="#projects">Projects</a>
             <a href="#certificate">Certifications</a>
             <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
             <a href="#contact">Contact</a>
         </nav>
 
@@ -37,17 +45,19 @@
         </button>
    </header>
 
+    <main id="main-content">
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-text">
             <h3>Hello, I'm</h3>
             <h1>Vinay Kumar Kushwaha</h1>
-            <h2>Software Engineer & Web Developer</h2>
+            <h2><span id="typing-text" aria-live="polite">Software Engineer &amp; Web Developer</span><span class="typing-cursor" aria-hidden="true"></span></h2>
 
             <p>
-                Computer Science Engineering graduate passionate about
-                software development, web technologies and machine learning.
-                Focused on building efficient and user-friendly applications.
+                Computer Science Engineering graduate building responsive web applications,
+                full-stack student management systems and machine learning projects.
+                Currently pursuing M.Tech in Data Science and focused on practical,
+                user-friendly software solutions.
             </p>
 
             <div class="buttons">
@@ -56,11 +66,11 @@
             </div>
 
             <div class="socials">
-                <a href="https://www.linkedin.com/in/vinay-kushwaha-7bzd/" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-                <a href="https://github.com/Vinaykushwaha047" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-                <a href="https://www.instagram.com/classy_vinay_07/" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/vinay-kushwaha-7bzd/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                <a href="https://github.com/Vinaykushwaha047" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/classy_vinay_07/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
                 <a href="mailto:kushwahavinay047@gmail.com" class="mail-link" aria-label="Email"><i class="far fa-envelope" aria-hidden="true"></i></a>
-                <a href="https://x.com/VinayKu68808032" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+                <a href="https://x.com/VinayKu68808032" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
             </div>
         </div>
 
@@ -78,16 +88,23 @@
         <div class="about-content">
             <div class="about-card">
                 <p>
-                    I am a Computer Science Engineering graduate with strong
-                    knowledge of programming, databases, web development,
-                    and machine learning.
+                    I am a Computer Science Engineering graduate and a developer
+                    with a strong foundation in programming, databases, web
+                    development and machine learning.
                 </p>
 
                 <p>
-                    I enjoy creating modern web applications and solving
-                    real-world problems using technology. I am continuously
-                    learning new skills and improving my development abilities.
+                    I enjoy turning practical problems into clean, responsive
+                    applications. My work includes full-stack web development,
+                    student management systems and data-focused machine learning
+                    projects, and I continue to improve my engineering and
+                    problem-solving skills.
                 </p>
+                <div class="about-highlights" aria-label="Professional highlights">
+                    <span><strong>B.Tech</strong> Computer Science</span>
+                    <span><strong>M.Tech</strong> Data Science</span>
+                    <span><strong>Focus</strong> Full-Stack Development</span>
+                </div>
             </div>
         </div>
     </section>
@@ -98,50 +115,42 @@
             <h2>Technical Skills</h2>
         </div>
 
-        <div class="skills-container">
-            <div class="skill-box">
-                <img src="Image/c.png" alt="">
-                <h3>C</h3>
+        <div class="skills-category-grid">
+            <div class="skill-category">
+                <h3>Programming Languages</h3>
+                <div class="skills-container">
+                    <div class="skill-box"><img src="Image/c.png" alt="C logo"><h3>C</h3></div>
+                    <div class="skill-box"><img src="Image/c++.png" alt="C++ logo"><h3>C++</h3></div>
+                    <div class="skill-box"><img src="Image/python.png" alt="Python logo"><h3>Python</h3></div>
+                    <div class="skill-box"><img src="Image/js.png" alt="JavaScript logo"><h3>JavaScript</h3></div>
+                </div>
             </div>
 
-            <div class="skill-box">
-                <img src="Image/c++.png" alt="">
-                <h3>C++</h3>
+            <div class="skill-category">
+                <h3>Web Development</h3>
+                <div class="skills-container">
+                    <div class="skill-box"><img src="Image/html.png" alt="HTML logo"><h3>HTML</h3></div>
+                    <div class="skill-box"><img src="Image/css.png" alt="CSS logo"><h3>CSS</h3></div>
+                    <div class="skill-box"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js logo"><h3>Node.js</h3></div>
+                    <div class="skill-box"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express.js logo"><h3>Express.js</h3></div>
+                </div>
             </div>
 
-            <div class="skill-box">
-                <img src="Image/python.png" alt="">
-                <h3>Python</h3>
+            <div class="skill-category">
+                <h3>Database &amp; Data</h3>
+                <div class="skills-container">
+                    <div class="skill-box"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL logo"><h3>MySQL</h3></div>
+                    <div class="skill-box"><i class="fa-solid fa-chart-line skill-icon" aria-hidden="true"></i><h3>Streamlit</h3></div>
+                </div>
             </div>
 
-            <div class="skill-box">
-                <img src="Image/html.png" alt="">
-                <h3>HTML</h3>
-            </div>
-
-            <div class="skill-box">
-                <img src="Image/css.png" alt="">
-                <h3>CSS</h3>
-            </div>
-
-            <div class="skill-box">
-                <img src="Image/js.png" alt="">
-                <h3>JavaScript</h3>
-            </div>
-
-            <div class="skill-box">
-                <img src="Image/github.png" alt="">
-                <h3>GitHub</h3>
-            </div>
-
-             <div class="skill-box">
-                <i class="fa-solid fa-chart-line skill-icon" aria-hidden="true"></i>
-                <h3>Streamlit</h3>
-            </div>
-
-             <div class="skill-box">
-                <i class="fa-solid fa-microchip skill-icon" aria-hidden="true"></i>
-                <h3>Hardware</h3>
+            <div class="skill-category">
+                <h3>Platforms &amp; Other</h3>
+                <div class="skills-container">
+                    <div class="skill-box"><img src="Image/github.png" alt="GitHub logo"><h3>GitHub</h3></div>
+                    <div class="skill-box"><img src="https://cdn.simpleicons.org/capacitor/119EFF" alt="Capacitor logo"><h3>Capacitor</h3></div>
+                    <div class="skill-box"><i class="fa-solid fa-microchip skill-icon" aria-hidden="true"></i><h3>Hardware</h3></div>
+                </div>
             </div>
         </div>
     </section>
@@ -166,7 +175,27 @@
             <div class="skill-box">
                 <img src="Image/git.png" alt="">
                 <h3>Git</h3>
-            </div>        
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" alt="Android Studio logo">
+                <h3>Android Studio</h3>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.simpleicons.org/render/46E3B7" alt="Render logo">
+                <h3>Render</h3>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.simpleicons.org/tidb/6D4AFF" alt="TiDB Cloud logo">
+                <h3>TiDB Cloud</h3>
+            </div>
+
+            <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL CLI logo">
+                <h3>MySQL CLI</h3>
+            </div>
         </div>
     </section>
 
@@ -213,15 +242,26 @@
                 </div>
             </div>
 
-             <div class="project-card">
+            <div class="project-card">
                 <img src="Image/project5.jpg" alt="Blinkit clone website preview">
                 <h3>Blinkit clone Website</h3>
                 <p>
                     Developed a Blinkit Clone using HTML, CSS, and JavaScript with product search, categories, and cart functionality.
                 </p>
-
                 <div class="project-buttons">
                     <a href="https://vinaykushwaha047.github.io/Blinkit_clone/" target="_blank" rel="noopener noreferrer" class="view-btn">View Live <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="Image/project6.png" alt="Maihar Physical Academy preview">
+                <h3>Maihar Physical Academy</h3>
+                <p>
+                    Full Stack Web Application &amp; Android App for managing students,
+                    attendance, fees, notices and profiles.
+                </p>
+                <div class="project-buttons">
+                    <a href="https://vinaykushwaha047.github.io/Maihar_Physical_academy/" target="_blank" rel="noopener noreferrer" class="view-btn">View Live <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
                 </div>
             </div>
         </div>
@@ -234,55 +274,80 @@
         </div>
 
         <div class="certificate-container">
-            <a href="https://drive.google.com/file/d/1c8N24DcKflo0UQAzfmpelAdooJfkVsNW/view?usp=drive_link"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="certificate-link">
-                <div class="certificate-card">
-                    <h3>C++ Programming</h3>
-                    <p>Skill UP by Simplilearn</p>
+            <div class="certificate-link certificate-flip" tabindex="0" role="button" aria-label="Flip C++ Programming certificate">
+                <div class="certificate-card-inner">
+                    <div class="certificate-face certificate-front">
+                        <span class="certificate-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+                        <h3>C++ Programming</h3>
+                        <p>Skill UP by Simplilearn</p>
+                    </div>
+                    <div class="certificate-face certificate-back">
+                        <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                        <h3>C++ Programming</h3>
+                        <a class="certificate-view-btn" href="https://drive.google.com/file/d/1c8N24DcKflo0UQAzfmpelAdooJfkVsNW/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
-            <a href="https://drive.google.com/file/d/1wxk4sFELl3ip06LRBP_Fax6QW2vDRqWE/view?usp=drive_link"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="certificate-link">
-                <div class="certificate-card">
-                    <h3>Advanced C++ Course</h3>
-                    <p>Skill UP by Simplilearn</p>
+            <div class="certificate-link certificate-flip" tabindex="0" role="button" aria-label="Flip Advanced C++ Course certificate">
+                <div class="certificate-card-inner">
+                    <div class="certificate-face certificate-front">
+                        <span class="certificate-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+                        <h3>Advanced C++ Course</h3>
+                        <p>Skill UP by Simplilearn</p>
+                    </div>
+                    <div class="certificate-face certificate-back">
+                        <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                        <h3>Advanced C++ Course</h3>
+                        <a class="certificate-view-btn" href="https://drive.google.com/file/d/1wxk4sFELl3ip06LRBP_Fax6QW2vDRqWE/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
-            <a href="https://drive.google.com/file/d/1-508JqwxTsA8vaQ9O0jw-WmxEh2fhJHj/view?usp=drive_link"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="certificate-link">
-                <div class="certificate-card">
-                    <h3>Future With Machine Learning</h3>
-                    <p>The SAGE Winter School</p>
+            <div class="certificate-link certificate-flip" tabindex="0" role="button" aria-label="Flip Future With Machine Learning certificate">
+                <div class="certificate-card-inner">
+                    <div class="certificate-face certificate-front">
+                        <span class="certificate-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+                        <h3>Future With Machine Learning</h3>
+                        <p>The SAGE Winter School</p>
+                    </div>
+                    <div class="certificate-face certificate-back">
+                        <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                        <h3>Future With Machine Learning</h3>
+                        <a class="certificate-view-btn" href="https://drive.google.com/file/d/1-508JqwxTsA8vaQ9O0jw-WmxEh2fhJHj/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
-            <a href="https://drive.google.com/file/d/1dEg6aR4fHEWe739QApnwg-gb4FbKDVIt/view?usp=drive_link"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="certificate-link">
-                <div class="certificate-card">
-                    <h3>Data Processing & Business Analysis</h3>
-                    <p>Anudip Foundation</p>
+            <div class="certificate-link certificate-flip" tabindex="0" role="button" aria-label="Flip Data Processing and Business Analysis certificate">
+                <div class="certificate-card-inner">
+                    <div class="certificate-face certificate-front">
+                        <span class="certificate-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+                        <h3>Data Processing &amp; Business Analysis</h3>
+                        <p>Anudip Foundation</p>
+                    </div>
+                    <div class="certificate-face certificate-back">
+                        <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                        <h3>Data Processing &amp; Business Analysis</h3>
+                        <a class="certificate-view-btn" href="https://drive.google.com/file/d/1dEg6aR4fHEWe739QApnwg-gb4FbKDVIt/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
                 </div>
-            </a>
+            </div>
 
-             <a href="https://drive.google.com/file/d/1WsgoTSDOeHQ2Cbmb27korvtIlhe_OF5c/view?usp=sharing"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="certificate-link">
-                <div class="certificate-card">
-                    <h3>Hardware Awareness Program</h3>
-                    <p>DISHA Institute</p>
+            <div class="certificate-link certificate-flip" tabindex="0" role="button" aria-label="Flip Hardware Awareness Program certificate">
+                <div class="certificate-card-inner">
+                    <div class="certificate-face certificate-front">
+                        <span class="certificate-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+                        <h3>Hardware Awareness Program</h3>
+                        <p>DISHA Institute</p>
+                    </div>
+                    <div class="certificate-face certificate-back">
+                        <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                        <h3>Hardware Awareness Program</h3>
+                        <a class="certificate-view-btn" href="https://drive.google.com/file/d/1WsgoTSDOeHQ2Cbmb27korvtIlhe_OF5c/view?usp=sharing" target="_blank" rel="noopener noreferrer">View Certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    </div>
                 </div>
-            </a>
+            </div>
         </div>
     </section>
 
@@ -292,30 +357,135 @@
             <h2>Education</h2>
         </div>
 
-        <div class="edu-container">
-            <div class="edu-card">
-                <h3>M.Tech - Data Science</h3>
-                <p>SAM Global University, Raisen | SAM</p>
-                <span>2025 - 2027 | CGPA: Running</span>
-            </div>
+        <div class="edu-container education-timeline">
+            <article class="edu-card timeline-item timeline-current">
+                <div class="timeline-marker" aria-hidden="true">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="edu-card-content">
+                    <div class="edu-card-header">
+                        <div>
+                            <span class="edu-level">Postgraduate</span>
+                            <h3>M.Tech - Data Science</h3>
+                        </div>
+                        <span class="status-badge status-current"><i class="fa-solid fa-spinner" aria-hidden="true"></i> In Progress</span>
+                    </div>
+                    <p class="edu-institution"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> SAM Global University, Raisen | SAM</p>
+                    <div class="edu-meta">
+                        <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> Jul. 2026 - Present</span>
+                        <span><i class="fa-solid fa-chart-line" aria-hidden="true"></i> CGPA: Running</span>
+                    </div>
+                </div>
+            </article>
 
-            <div class="edu-card">
-                <h3>B.Tech - Computer Science Engineering</h3>
-                <p>Sagar Institute of Research & Technology-Excellence, Bhopal | RGPV</p>
-                <span>2021 - 2025 | CGPA: 6.81</span>
-            </div>
+            <article class="edu-card timeline-item">
+                <div class="timeline-marker" aria-hidden="true">
+                    <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <div class="edu-card-content">
+                    <div class="edu-card-header">
+                        <div>
+                            <span class="edu-level">Undergraduate</span>
+                            <h3>B.Tech - Computer Science Engineering</h3>
+                        </div>
+                        <span class="status-badge status-completed"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Completed</span>
+                    </div>
+                    <p class="edu-institution"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Sagar Institute of Research &amp; Technology-Excellence, Bhopal | RGPV</p>
+                    <div class="edu-meta">
+                        <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> Jun. 2021 - Jun. 2025</span>
+                        <span><i class="fa-solid fa-chart-line" aria-hidden="true"></i> CGPA: 6.81</span>
+                    </div>
+                </div>
+            </article>
 
-            <div class="edu-card">
-                <h3>12th Board</h3>
-                <p>Govt. Excellence H.S. School Maihar | MP Board</p>
-                <span>2020 - 2021 | 64%</span>
-            </div>
+            <article class="edu-card timeline-item">
+                <div class="timeline-marker" aria-hidden="true">
+                    <i class="fa-solid fa-school"></i>
+                </div>
+                <div class="edu-card-content">
+                    <div class="edu-card-header">
+                        <div>
+                            <span class="edu-level">Higher Secondary</span>
+                            <h3>12th Board</h3>
+                        </div>
+                        <span class="status-badge status-completed"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Completed</span>
+                    </div>
+                    <p class="edu-institution"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Govt. Excellence H.S. School Maihar | MP Board</p>
+                    <div class="edu-meta">
+                        <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> 2020 - 2021</span>
+                        <span><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Percentage: 64%</span>
+                    </div>
+                </div>
+            </article>
 
-            <div class="edu-card">
-                <h3>10th Board</h3>
-                <p>Saraswati Shishu Mandir H.S. School Maihar | MP Board</p>
-                <span>2018 - 2019 | 68.2%</span>
-            </div>
+            <article class="edu-card timeline-item">
+                <div class="timeline-marker" aria-hidden="true">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <div class="edu-card-content">
+                    <div class="edu-card-header">
+                        <div>
+                            <span class="edu-level">Secondary</span>
+                            <h3>10th Board</h3>
+                        </div>
+                        <span class="status-badge status-completed"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Completed</span>
+                    </div>
+                    <p class="edu-institution"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Saraswati Shishu Mandir H.S. School Maihar | MP Board</p>
+                    <div class="edu-meta">
+                        <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> 2018 - 2019</span>
+                        <span><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Percentage: 68.2%</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="experience" id="experience">
+        <div class="section-title">
+            <h2>Experience</h2>
+        </div>
+
+        <div class="experience-timeline">
+            <article class="experience-card reveal">
+                <div class="experience-marker" aria-hidden="true">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div class="experience-content">
+                    <div class="experience-header">
+                        <div>
+                            <span class="experience-type">Independent Project Experience</span>
+                            <h3>Full-Stack &amp; Software Development</h3>
+                        </div>
+                        <span class="status-badge status-current">Ongoing</span>
+                    </div>
+                    <p>
+                        Designing and building responsive web applications and management
+                        systems using HTML, CSS, JavaScript, Python, Node.js, Express.js,
+                        MySQL and Android packaging with Capacitor.
+                    </p>
+                </div>
+            </article>
+
+            <article class="experience-card reveal">
+                <div class="experience-marker" aria-hidden="true">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <div class="experience-content">
+                    <div class="experience-header">
+                        <div>
+                            <span class="experience-type">Career Objective</span>
+                            <h3>Entry-Level Software Development</h3>
+                        </div>
+                        <span class="status-badge status-completed">Available</span>
+                    </div>
+                    <p>
+                        Seeking an entry-level opportunity to apply programming, database,
+                        web development and problem-solving fundamentals in real-world
+                        software or data-focused projects.
+                    </p>
+                </div>
+            </article>
         </div>
     </section>
 
@@ -331,6 +501,11 @@
                     <p>
                         Feel free to send me a message in the contact form
                     </p>
+                    <div class="contact-direct-links" aria-label="Direct contact links">
+                        <a href="mailto:kushwahavinay047@gmail.com"><i class="far fa-envelope" aria-hidden="true"></i> Email</a>
+                        <a href="https://www.linkedin.com/in/vinay-kushwaha-7bzd/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+                        <a href="https://github.com/Vinaykushwaha047" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                    </div>
                     <div class="orb orb-one"></div>
                     <div class="orb orb-two"></div>
                 </div>
@@ -372,6 +547,8 @@
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer>

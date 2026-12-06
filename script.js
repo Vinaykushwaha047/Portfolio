@@ -21,8 +21,72 @@ navLinks?.querySelectorAll("a").forEach((link) => {
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") setMenuOpen(false);
+  if (event.key === "Escape") {
+    setMenuOpen(false);
+    certificateCards.forEach((card) => card.classList.remove("is-flipped"));
+  }
 });
+
+const certificateCards = document.querySelectorAll(".certificate-flip");
+
+certificateCards.forEach((card) => {
+  card.addEventListener("click", (event) => {
+    if (event.target.closest(".certificate-view-btn")) return;
+
+    certificateCards.forEach((otherCard) => {
+      if (otherCard !== card) otherCard.classList.remove("is-flipped");
+    });
+    card.classList.toggle("is-flipped");
+  });
+
+  card.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    if (event.target.closest(".certificate-view-btn")) return;
+
+    event.preventDefault();
+    card.classList.toggle("is-flipped");
+  });
+});
+
+document.addEventListener("click", (event) => {
+  if (!event.target.closest(".certificate-flip")) {
+    certificateCards.forEach((card) => card.classList.remove("is-flipped"));
+  }
+});
+
+const typingText = document.getElementById("typing-text");
+const typingRoles = [
+  "Software Engineer",
+  "Web Developer",
+  "Full-Stack Developer"
+];
+
+if (typingText && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  let roleIndex = 0;
+  let characterIndex = 0;
+  let isDeleting = false;
+
+  const typeRole = () => {
+    const role = typingRoles[roleIndex];
+    typingText.textContent = isDeleting
+      ? role.slice(0, characterIndex--)
+      : role.slice(0, characterIndex++);
+
+    if (!isDeleting && characterIndex > role.length) {
+      isDeleting = true;
+      window.setTimeout(typeRole, 1400);
+    } else if (isDeleting && characterIndex < 0) {
+      isDeleting = false;
+      roleIndex = (roleIndex + 1) % typingRoles.length;
+      window.setTimeout(typeRole, 260);
+    } else {
+      window.setTimeout(typeRole, isDeleting ? 45 : 75);
+    }
+  };
+
+  typingText.textContent = "";
+  window.setTimeout(typeRole, 300);
+}
 
 const progressBar = document.querySelector(".scroll-progress");
 const backToTop = document.querySelector(".back-to-top");
@@ -50,7 +114,7 @@ backToTop?.addEventListener("click", () => {
 updateScrollUI();
 
 const revealItems = document.querySelectorAll(
-  ".section-title, .about-card, .skill-box, .project-card, .certificate-link, .edu-card, .contact-form-shell"
+  ".section-title, .about-card, .skill-category, .skill-box, .project-card, .certificate-link, .edu-card, .experience-card, .contact-form-shell"
 );
 
 if ("IntersectionObserver" in window) {
@@ -102,6 +166,12 @@ const formStatus = document.getElementById("form-status");
 if (window.emailjs) {
   window.emailjs.init({ publicKey: PUBLIC_KEY });
 }
+
+contactForm?.addEventListener("input", () => {
+  if (!formStatus?.textContent) return;
+  formStatus.textContent = "";
+  formStatus.dataset.state = "";
+});
 
 contactForm?.addEventListener("submit", async (event) => {
   event.preventDefault();
